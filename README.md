@@ -1,4 +1,4 @@
-# Slime Scale (game-12)
+# Slime Scale (game-2)
 
 A scale-based exploration and civilization-building prototype built independently in Unity at the end of 12th grade.
 
@@ -14,6 +14,11 @@ https://github.com/user-attachments/assets/720591b0-4216-4441-a90b-3521f9df974e
     <td>
 
 https://github.com/user-attachments/assets/7d7fad0a-3018-4a76-a724-29018f6878cc
+
+</td>
+    <td>
+
+https://github.com/user-attachments/assets/aaff6332-f171-4537-be83-b6f870a93e47
 
 </td>
   </tr>
