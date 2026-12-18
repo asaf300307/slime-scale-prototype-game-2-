@@ -4,21 +4,27 @@ A scale-based exploration and civilization-building prototype built independentl
 
 ## Gameplay Preview
 
+<table>
+  <tr>
+    <td>
+
 https://github.com/user-attachments/assets/720591b0-4216-4441-a90b-3521f9df974e
 
+</td>
+    <td>
 
 https://github.com/user-attachments/assets/7d7fad0a-3018-4a76-a724-29018f6878cc
 
+</td>
+  </tr>
+</table>
 
 ## About the Game
 *Slime Scale* is an early, unreleased prototype with more focus on game design. You play as a slime building a civilization in a world that physically grows larger the further you venture from your starting area—meaning you have to grow along with it to match the scale of your surroundings.
 
-<img width="1587" height="888" alt="image" src="https://github.com/user-attachments/assets/527a98d1-2629-4e76-bc26-af9725e9a82f" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/527a98d1-2629-4e76-bc26-af9725e9a82f" />
 
-<img width="2210" height="1234" alt="image" src="https://github.com/user-attachments/assets/d600eaca-9437-43cc-b9f8-c6d561f21f84" />
-
-
-
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/d600eaca-9437-43cc-b9f8-c6d561f21f84" />
 
 ### Key Concepts
 - **An Expanding World:** As you move away from the spawn area, trees, terrain, and monsters scale up dramatically, making you feel tiny in the outer world.
